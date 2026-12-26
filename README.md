@@ -107,8 +107,8 @@ A comprehensive and robust RESTful API for tracking and managing personal expens
 
 ### 1. Clone the repository:
 ```bash
-git clone https://github.com/your-username/expense-management-api.git
-cd expense-management-api
+git clone https://github.com/Amirrdoustdar/expanse_api.git
+cd expanse_api
 ```
 
 ### 2. Create and activate a virtual environment:
